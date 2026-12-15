@@ -141,9 +141,9 @@ wpan0（Thread 網卡）：已預先啟動。
 利用 wpa_passphrase 直接生成帶有加密密碼的標準 Wi-Fi 連線設定檔，強行塞給核心：
 
 Bash
-`sudo wpa_passphrase "liru_5G" "0922760028" | sudo tee /etc/wpa_supplicant/wpa_supplicant.conf`
+`sudo wpa_passphrase "YOUR_SSID" "YOUR_PASSWORD" | sudo tee /etc/wpa_supplicant/wpa_supplicant.conf`
 2. 第二劍：逼無線網卡起床連線
-直接呼叫 wpa_supplicant 核心主程式在背景開跑，強迫網卡晶片（wlan0）去跟客廳的 TP-Link 分享器（liru_5G）進行無線電對接（握手）：
+直接呼叫 wpa_supplicant 核心主程式在背景開跑，強迫網卡晶片（wlan0）去跟客廳的 TP-Link 分享器（YOUR_SSID）進行無線電對接（握手）：
 
 Bash
 `sudo wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf`
